@@ -1,0 +1,20 @@
+global _start
+
+section .data
+
+hello  db  "hello world",10
+lenghtequ  $-hello
+
+section .text 
+
+_start:
+
+mov eax,4
+mov ebx,1
+mov ecx,hello
+mov edx,lenght
+int 80h
+
+xorebx,ebx
+mov eax,1
+int 80h
